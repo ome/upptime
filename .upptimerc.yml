@@ -54,14 +54,6 @@ sites:
     url: https://workshop.openmicroscopy.org
   - name: OME Q&A
     url: http://qa.openmicroscopy.org.uk/
-  - name: OME gate (22)
-    check: "tcp-ping"
-    url: $OME_GATE
-    port: 22
-  - name: OME gate (443)
-    check: "tcp-ping"
-    url: $OME_GATE
-    port: 443
   - name: UoD SLS OMERO (authenticated)
     url: https://nightshade.openmicroscopy.org
   - name: UoD SLS OMERO (4063)
